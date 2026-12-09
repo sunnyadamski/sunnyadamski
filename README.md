@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Adam
 
-<!--
-**sunnyadamski/sunnyadamski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a data and AI professional based in Ireland, with a background in computational physics.
 
-Here are some ideas to get you started:
+I enjoy building practical software and data systems, exploring machine learning, and understanding how complex systems work. My interests sit where data engineering, AI, software development and scientific computing overlap.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Things I work with
+
+- Python and SQL
+- Databricks, Spark and Azure
+- Data pipelines, APIs and analytics
+- Machine learning and neural networks
+- Power BI and data visualisation
+- Docker, Linux and self-hosted services
+
+## Side projects
+
+Outside work, I build small products and experiments involving home-lab infrastructure, electronics and miniature painting. One current project is [Paint Shelf](https://miniature-paint-tracker.paintshelf.workers.dev/), a tool for tracking miniature paints and recipes.
+
+I'm also interested in GPU programming, home technology, music and practical engineering projects.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/adam-morrissey)
