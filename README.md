@@ -15,6 +15,6 @@ I enjoy building practical software and data systems, exploring machine learning
 
 ## Side projects
 
-Outside work, I build small products and experiments involving home-lab infrastructure, electronics and miniature painting. One current project is [Paint Shelf](https://miniature-paint-tracker.paintshelf.workers.dev/), a tool for tracking miniature paints and recipes.
+Outside work, I build small products and experiments involving home-lab infrastructure, electronics and miniature painting.
 
-I'm also interested in GPU programming, home technology, music and practical engineering projects.
+I'm also interested in GPU programming, home technology, music and practical engineering project.
