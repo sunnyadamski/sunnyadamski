@@ -18,3 +18,7 @@ I enjoy building practical software and data systems, exploring machine learning
 Outside work, I build small products and experiments involving home-lab infrastructure, electronics and miniature painting.
 
 I'm also interested in GPU programming, home technology, music and practical engineering project.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/adam-morrissey-5b1a9a216)
